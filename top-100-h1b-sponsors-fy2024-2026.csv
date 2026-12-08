@@ -1,0 +1,101 @@
+rank,employer,approvals_fy2024_2026,approvals_fy2026,approval_rate_pct,median_offered_salary_usd,primary_state,top_roles,goodtoapply_url
+1,Amazon,50837,16896,99,158000,VA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/amazon/
+2,Tata Consultancy Services,19252,5539,95,89000,MD,Computer Systems Engineers/Architects; Computer Programmers,https://goodtoapply.com/company/tata-consultancy-services/
+3,Google,17095,6167,99,188000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/google/
+4,Cognizant,15780,3514,99,109900,TX,Computer Systems Engineers/Architects; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/cognizant-technology-solutions/
+5,Infosys,15203,4206,98,92600,TX,Computer Systems Engineers/Architects; Information Technology Project Managers,https://goodtoapply.com/company/infosys/
+6,Meta,15134,3997,99,210000,CA,Software Developers; Computer And Information Research Scient,https://goodtoapply.com/company/meta-platforms/
+7,Microsoft,14811,3828,98,173200,WA,Software Developers; Data Scientists,https://goodtoapply.com/company/microsoft/
+8,Apple,14540,5285,99,175800,CA,"Software Developers; Electronics Engineers, Except Computer",https://goodtoapply.com/company/apple/
+9,Deloitte,10499,2804,99,129700,PA,Software Developers; Accountants And Auditors,https://goodtoapply.com/company/deloitte/
+10,Walmart,9003,2392,99,146400,AR,Software Developers; Business Intelligence Analysts,https://goodtoapply.com/company/walmart/
+11,HCLTech,7874,2227,98,112900,CA,Computer Systems Engineers/Architects; Information Technology Project Managers,https://goodtoapply.com/company/hcl-technologies/
+12,JPMorgan Chase,7838,2780,99,159100,IL,Software Developers; Financial And Investment Analysts,https://goodtoapply.com/company/jpmorgan-chase/
+13,Oracle,7189,2300,99,144300,TX,Software Developers; Computer Systems Analysts,https://goodtoapply.com/company/oracle/
+14,Capgemini,7092,2111,98,130300,IL,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/capgemini/
+15,Ernst & Young,7049,1910,98,150000,NJ,Accountants And Auditors; Database Administrators,
+16,IBM,6567,1612,99,128900,NC,Computer Systems Analysts; Software Developers,https://goodtoapply.com/company/ibm/
+17,LTIMindtree,6173,1830,99,105200,NJ,Software Developers; Computer Systems Engineers/Architects,https://goodtoapply.com/company/ltimindtree/
+18,Accenture,5787,1732,99,136100,IL,Computer Systems Analysts; Information Technology Project Managers,https://goodtoapply.com/company/accenture/
+19,Fidelity Investments,5755,2002,99,125100,MA,Software Developers; Data Scientists,https://goodtoapply.com/company/fidelity-investments/
+20,NVIDIA,5722,2436,99,187600,CA,"Software Developers; Electronics Engineers, Except Computer",https://goodtoapply.com/company/nvidia/
+21,Intel,5561,940,97,130300,AZ,"Electronics Engineers, Except Computer; Materials Engineers",https://goodtoapply.com/company/intel/
+22,Tesla,5226,2368,97,150100,TX,Manufacturing Engineers; Software Developers,https://goodtoapply.com/company/tesla/
+23,Wipro,5038,1547,97,98000,NJ,Computer Programmers; Computer Systems Engineers/Architects,https://goodtoapply.com/company/wipro/
+24,Cisco Systems,5013,1691,99,149600,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/cisco-systems/
+25,Goldman Sachs,4693,1575,98,129000,NY,Software Developers; Financial Quantitative Analysts,https://goodtoapply.com/company/goldman-sachs/
+26,Salesforce,4581,1517,99,201700,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/salesforce/
+27,Citi,3986,1522,99,157300,NY,Software Developers; Financial Quantitative Analysts,https://goodtoapply.com/company/citi/
+28,Qualcomm,3979,1345,98,141600,CA,"Electronics Engineers, Except Computer; Software Developers",https://goodtoapply.com/company/qualcomm/
+29,PwC,3798,1240,99,177000,FL,Computer And Information Systems Manager; Operations Research Analysts,https://goodtoapply.com/company/pwc/
+30,Compunnel Software Group,3624,1348,97,110000,NJ,Software Developers; Computer Systems Analysts,https://goodtoapply.com/company/compunnel-software-group/
+31,Capital One,3412,1563,,142200,VA,Data Scientists; Software Developers,https://goodtoapply.com/company/capital-one/
+32,Tech Mahindra,3213,861,98,106000,NJ,Software Developers; Computer Systems Analysts,https://goodtoapply.com/company/tech-mahindra/
+33,Intuit,2617,928,99,180000,CA,Software Developers; Operations Research Analysts,https://goodtoapply.com/company/intuit/
+34,ByteDance,2588,658,99,213300,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/bytedance/
+35,LinkedIn,2563,692,99,179100,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/linkedin/
+36,Morgan Stanley,2508,928,99,166000,NY,Software Developers; Financial And Investment Analysts,https://goodtoapply.com/company/morgan-stanley/
+37,Mphasis,2487,887,99,120000,NY,Computer Programmers; Software Developers,https://goodtoapply.com/company/mphasis/
+38,Adobe,2413,849,98,187000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/adobe/
+39,Ford Motor Company,2377,835,98,129800,MI,Software Developers; Automotive Engineers,https://goodtoapply.com/company/ford-motor/
+40,Uber,2369,799,99,192000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/uber/
+41,Bank of America,2362,710,,160000,NC,Software Developers; Financial And Investment Analysts,https://goodtoapply.com/company/bank-of-america/
+42,Bloomberg,2322,884,99,151800,NY,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/bloomberg/
+43,Paypal,2258,735,98,175400,CA,Software Developers; Computer And Information Systems Manager,
+44,McKinsey & Company,2213,728,98,192000,NY,Management Analysts; Software Developers,
+45,Visa,2197,626,99,145200,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/visa/
+46,General Motors,2175,751,99,140700,MI,Software Developers; Mechanical Engineers,https://goodtoapply.com/company/general-motors/
+47,CGI,2148,793,98,113000,VA,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/cgi/
+48,American Express,2134,499,99,150000,NY,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/american-express/
+49,TikTok,2089,710,98,202900,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/tiktok/
+50,Cummins,2072,676,97,102200,TN,Mechanical Engineers; Electrical Engineers,https://goodtoapply.com/company/cummins/
+51,Barclays,1986,781,97,160000,NY,Software Developers; Business Intelligence Analysts,https://goodtoapply.com/company/barclays/
+52,Advanced Micro Devices,1901,542,99,151100,CA,"Electronics Engineers, Except Computer; Software Developers",https://goodtoapply.com/company/advanced-micro-devices/
+53,ServiceNow,1889,659,98,149600,CA,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/servicenow/
+54,CVS Health,1888,825,99,140000,RI,Software Developers; Pharmacists,https://goodtoapply.com/company/cvs-health/
+55,Rivian,1846,587,99,158500,CA,Mechanical Engineers; Software Developers,https://goodtoapply.com/company/rivian/
+56,U S Bank National Association,1812,538,99,128800,MN,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/us-bank-national-association/
+57,Randstad,1811,651,97,130000,MA,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/randstad/
+58,Siemens,1780,626,99,132600,FL,Software Developers; Electrical Engineers,https://goodtoapply.com/company/siemens/
+59,UST Global,1738,596,99,111900,CA,Software Developers; Computer Systems Analysts,https://goodtoapply.com/company/ust-global/
+60,Palo Alto Networks,1657,611,98,182300,CA,Software Developers; Network And Computer Systems Administrat,https://goodtoapply.com/company/palo-alto-networks/
+61,Stanford University,1642,465,,90000,CA,Molecular And Cellular Biologists; Biochemists And Biophysicists,https://goodtoapply.com/company/stanford-university/
+62,Virtusa,1610,522,98,120000,MA,Computer Systems Analysts; Computer Systems Engineers/Architects,https://goodtoapply.com/company/virtusa/
+63,Wells Fargo,1606,559,,143000,SD,Software Developers; Financial Quantitative Analysts,https://goodtoapply.com/company/wells-fargo/
+64,eBay,1604,556,99,194000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/ebay/
+65,UnitedHealth Group,1603,515,99,125800,MN,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/unitedhealth-group/
+66,Applied Materials,1557,526,99,153000,CA,Industrial Engineers; Materials Engineers,https://goodtoapply.com/company/applied-materials/
+67,Boston Consulting Group,1546,654,96,190000,MA,Management Analysts; Data Scientists,https://goodtoapply.com/company/boston-consulting-group/
+68,FedEx,1525,607,99,115500,TN,Software Developers; Data Scientists,https://goodtoapply.com/company/fedex/
+69,Hexaware Technologies,1487,396,99,105200,NJ,Computer Programmers; Software Developers,https://goodtoapply.com/company/hexaware-technologies/
+70,Kforce,1478,523,91,118400,FL,Software Developers; Operations Research Analysts,https://goodtoapply.com/company/kforce/
+71,Comcast,1450,439,99,137100,PA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/comcast/
+72,AT&T,1432,415,99,166100,TX,Software Developers; Information Technology Project Managers,
+73,Mastercard,1426,360,99,137300,MO,Software Developers; Management Analysts,https://goodtoapply.com/company/mastercard/
+74,Charles Schwab,1416,412,99,155000,TX,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/charles-schwab/
+75,University of Michigan,1411,450,99,72100,MI,"Medical Scientists, Except Epidemiologis; Molecular And Cellular Biologists",https://goodtoapply.com/company/university-of-michigan/
+76,Elevance Health,1404,435,99,140000,IN,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/elevance-health/
+77,Lucid,1400,426,99,150300,CA,Software Developers; Automotive Engineers,https://goodtoapply.com/company/lucid/
+78,TT Commerce and Global Services,1400,1400,99,189600,CA,Software Developers; Market Research Analysts And Marketing S,https://goodtoapply.com/company/tt-commerce-and-global-services/
+79,Samsung,1392,511,99,156300,CA,"Electronics Engineers, Except Computer; Software Developers",https://goodtoapply.com/company/samsung/
+80,Persistent Systems,1383,342,99,112700,CA,Computer Programmers; Information Technology Project Managers,https://goodtoapply.com/company/persistent-systems/
+81,L and T Technology Services,1357,410,98,93100,NJ,Mechanical Engineers; Software Developers,https://goodtoapply.com/company/l-and-t-technology-services/
+82,Dell Technologies,1340,438,99,164700,TX,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/dell-technologies/
+83,Micron Technology,1305,448,99,130000,ID,"Electrical Engineers; Electronics Engineers, Except Computer",https://goodtoapply.com/company/micron-technology/
+84,DoorDash,1302,413,98,176600,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/doordash/
+85,T-Mobile,1282,416,99,148500,WA,Software Developers; Electrical Engineers,https://goodtoapply.com/company/t-mobile/
+86,Mayo Clinic,1267,407,99,85400,MN,"Physicians, All Other; Medical Scientists, Except Epidemiologis",https://goodtoapply.com/company/mayo-clinic/
+87,BlackRock,1256,439,98,145000,NJ,Software Developers; Financial Quantitative Analysts,https://goodtoapply.com/company/blackrock/
+88,Hewlett Packard Enterprise,1249,557,99,143800,TX,Computer Systems Engineers/Architects; Software Developers,https://goodtoapply.com/company/hewlett-packard-enterprise/
+89,KPMG,1235,494,98,146000,TX,Accountants And Auditors; Software Developers,https://goodtoapply.com/company/kpmg/
+90,Charter Communications,1230,499,92,121500,MO,Software Developers; Computer Network Architects,https://goodtoapply.com/company/charter-communications/
+91,Deutsche Bank,1204,384,99,135000,NY,Software Developers; Financial And Investment Analysts,https://goodtoapply.com/company/deutsche-bank/
+92,UBS,1200,429,99,145000,TN,Software Developers; Financial And Investment Analysts,https://goodtoapply.com/company/ubs/
+93,Expedia,1190,404,98,149200,WA,Software Developers; Data Scientists,https://goodtoapply.com/company/expedia/
+94,Fiserv Solutions,1184,357,99,132000,WI,Software Developers; Computer Systems Engineers/Architects,https://goodtoapply.com/company/fiserv-solutions/
+95,Synechron,1136,315,99,116000,NY,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/synechron/
+96,Cigna Healthcare,1125,388,99,149800,MO,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/cigna/
+97,Databricks,1087,467,,165000,CA,Software Developers; Computer Systems Engineers/Architects,https://goodtoapply.com/company/databricks/
+98,SAP America,1085,403,,161200,PA,Computer Systems Analysts; Software Developers,https://goodtoapply.com/company/sap/
+99,Snowflake,1085,396,98,167000,CA,Software Developers; Sales Engineers,https://goodtoapply.com/company/snowflake/
+100,Washington University in ST Louis,1070,345,98,240000,MO,"Health Specialties Teachers, Postseconda; Physicians, All Other",https://goodtoapply.com/company/washington-university-in-st-louis/

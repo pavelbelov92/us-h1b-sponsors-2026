@@ -1,0 +1,51 @@
+rank,employer,approvals_fy2024_2026,approvals_fy2026,approval_rate_pct,median_offered_salary_usd,primary_state,top_roles,goodtoapply_url
+1,University of Pennsylvania,889,299,99,328200,PA,"Health Specialties Teachers, Postseconda; Physicians, All Other",https://goodtoapply.com/company/university-of-pennsylvania/
+2,Jane Street Group,219,112,98,300000,NY,Software Developers; Financial Quantitative Analysts,https://goodtoapply.com/company/jane-street-group/
+3,Latham and Watkins,225,78,99,260000,NY,Lawyers; Business Intelligence Analysts,https://goodtoapply.com/company/latham-and-watkins/
+4,Roblox,521,216,99,259400,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/roblox/
+5,Reddit,224,82,99,258400,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/reddit/
+6,OpenAI OpCo,622,424,98,255000,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/openai-opco/
+7,Cleveland Clinic,814,288,99,251000,OH,"Physicians, All Other; Surgeons, All Other",https://goodtoapply.com/company/cleveland-clinic/
+8,People Center,241,120,98,240000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/people-center/
+9,Washington University in ST Louis,1070,345,98,240000,MO,"Health Specialties Teachers, Postseconda; Physicians, All Other",https://goodtoapply.com/company/washington-university-in-st-louis/
+10,Netflix,856,343,99,226200,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/netflix/
+11,Roku,303,57,,226200,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/roku/
+12,Citadel Securities Americas Services,249,148,98,225000,FL,Operations Research Analysts; Software Developers,
+13,Two Sigma Investments,263,96,99,220000,NY,Software Developers; Statisticians,https://goodtoapply.com/company/two-sigma-investments/
+14,Credit Karma,323,80,98,213500,CA,Software Developers; Statisticians,https://goodtoapply.com/company/credit-karma/
+15,ByteDance,2588,658,99,213300,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/bytedance/
+16,Cruise,243,26,,211500,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/cruise/
+17,Crusoe Energy Systems,212,144,97,210000,CA,Software Developers; Network And Computer Systems Administrat,https://goodtoapply.com/company/crusoe-energy-systems/
+18,Meta,15134,3997,99,210000,CA,Software Developers; Computer And Information Research Scient,https://goodtoapply.com/company/meta-platforms/
+19,Block,550,92,98,209600,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/block/
+20,Anthropic PBC,300,189,98,209100,CA,Software Developers; Computer And Information Research Scient,https://goodtoapply.com/company/anthropic-pbc/
+21,Datadog,228,96,,208000,NY,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/datadog/
+22,CrowdStrike,229,96,98,206100,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/crowdstrike/
+23,Waymo,544,271,99,205000,CA,Software Developers; Computer And Information Research Scient,https://goodtoapply.com/company/waymo/
+24,Spotify,283,92,98,204500,NY,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/spotify/
+25,TikTok,2089,710,98,202900,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/tiktok/
+26,Salesforce,4581,1517,99,201700,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/salesforce/
+27,Coupang Global,251,49,97,201300,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/coupang-global/
+28,Bain & Company,406,189,98,200000,MA,Management Analysts; Software Developers,
+29,Balyasny Asset Management L P,228,94,99,200000,IL,Financial Quantitative Analysts; Software Developers,https://goodtoapply.com/company/balyasny-asset-management/
+30,Maplebear,368,116,99,200000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/maplebear/
+31,Pure Storage,300,26,99,200000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/pure-storage/
+32,Social Finance,447,200,99,200000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/social-finance/
+33,Atlassian,621,177,99,195500,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/atlassian/
+34,Docusign,512,156,99,195100,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/docusign/
+35,Confluent,290,63,,195000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/confluent/
+36,eBay,1604,556,99,194000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/ebay/
+37,McKinsey & Company,2213,728,98,192000,NY,Management Analysts; Software Developers,
+38,Uber,2369,799,99,192000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/uber/
+39,BILL Operations,277,59,99,191600,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/bill-operations/
+40,Airbnb,492,155,99,191000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/airbnb/
+41,Applied Intuition,283,131,98,190000,CA,Software Developers; Software Quality Assurance Analysts And ,https://goodtoapply.com/company/applied-intuition/
+42,Boston Consulting Group,1546,654,96,190000,MA,Management Analysts; Data Scientists,https://goodtoapply.com/company/boston-consulting-group/
+43,Chime Financial,314,88,99,190000,CA,Software Developers; Operations Research Analysts,https://goodtoapply.com/company/chime-financial/
+44,TT Commerce and Global Services,1400,1400,99,189600,CA,Software Developers; Market Research Analysts And Marketing S,https://goodtoapply.com/company/tt-commerce-and-global-services/
+45,Zscaler,462,142,98,188900,CA,Software Developers; Information Technology Project Managers,https://goodtoapply.com/company/zscaler/
+46,Google,17095,6167,99,188000,CA,Software Developers; Data Scientists,https://goodtoapply.com/company/google/
+47,Rubrik,287,100,98,188000,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/rubrik/
+48,Box,243,93,98,187600,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/box/
+49,NVIDIA,5722,2436,99,187600,CA,"Software Developers; Electronics Engineers, Except Computer",https://goodtoapply.com/company/nvidia/
+50,VMware,679,153,98,187200,CA,Software Developers; Computer And Information Systems Manager,https://goodtoapply.com/company/vmware/
