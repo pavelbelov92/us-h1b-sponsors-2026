@@ -6,7 +6,7 @@ Built and maintained as part of **[GoodToApply](https://goodtoapply.com/)**:
 - **Search all 97,403 employers:** [goodtoapply.com](https://goodtoapply.com/)
 - **FY2027 H-1B Weighted Lottery Wage Level Calculator (Levels I-IV):** [goodtoapply.com/h1b-wage-level-calculator](https://goodtoapply.com/h1b-wage-level-calculator/)
 - **Cap-Exempt H-1B Employers (universities & research):** [goodtoapply.com/cap-exempt-h1b-sponsors](https://goodtoapply.com/cap-exempt-h1b-sponsors/)
-- **Free Chrome Extension for LinkedIn Jobs (no login, runs locally):** [GoodToApply on Chrome Web Store](https://chromewebstore.google.com/detail/goodtoapply-h-1b-sponsor/pklejhdcgimpapigflhfcoaamakhkejf)
+- **Free Browser Extension for LinkedIn Jobs (no login, runs locally):** [Chrome Web Store](https://chromewebstore.google.com/detail/goodtoapply-h1b-sponsor-c/pklejhdcgimpapigflhfcoaamakhkejf) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/goodtoapply-h1b-sponsor-/ihalcdjphnhcjfgibcgdiidihffiggae)
 
 ## Files in this repository
 - [`top-100-h1b-sponsors-fy2024-2026.csv`](./top-100-h1b-sponsors-fy2024-2026.csv) — Top 100 employers by total approved H-1B petitions (FY2024-FY2026)
